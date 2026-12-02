@@ -1,4 +1,5 @@
 import type { landingDataType } from "./landingTypes";
+import tictactoe from "#modules/landing/assets/TicTacToe.png"
 
 export const landingData = { games: [
   {
@@ -7,6 +8,6 @@ export const landingData = { games: [
     date: new Date("2026-11-30"),
     desc: "Marca 3 casillas en linea para ganar",
     dificulty: "facil",
-    image: ""
+    image: tictactoe
   }
 ]} satisfies landingDataType
