@@ -9,5 +9,13 @@ export const landingData = { games: [
     desc: "Marca 3 casillas en linea para ganar",
     dificulty: "facil",
     image: tictactoe
+  },
+  {
+    title: "Busca Minas",
+    slug: "minesweeper",
+    date: new Date("2026-12-2"),
+    desc: "Intenta no explotar",
+    dificulty: "normal",
+    image: ""
   }
 ]} satisfies landingDataType
