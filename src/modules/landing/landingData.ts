@@ -17,5 +17,13 @@ export const landingData = { games: [
     desc: "Intenta no explotar",
     dificulty: "normal",
     image: ""
+  },
+  {
+    title: "Minecraft",
+    slug: "minecraft",
+    date: new Date("2026-12-2"),
+    desc: "voxeles",
+    dificulty: "dificil",
+    image: ""
   }
 ]} satisfies landingDataType
