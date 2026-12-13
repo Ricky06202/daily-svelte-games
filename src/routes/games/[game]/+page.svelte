@@ -3,13 +3,17 @@
 	import type { PageProps } from "./$types";
 	import TicTacToe from "#modules/games/TicTacToe.svelte";
 	import Minesweeper from "#modules/games/Minesweeper.svelte";
+	import Minecraft from "#modules/games/Minecraft.svelte";
+
+  import { landingData } from "#modules/landing/landingData.ts";
   
 
   const { params }: PageProps = $props()
 
   const games = new Map<string, Component>([
-    ["tic-tac-toe", TicTacToe],
-    ["minesweeper", Minesweeper]
+    [landingData.games[0].slug, TicTacToe],
+    [landingData.games[1].slug, Minesweeper],
+    [landingData.games[2].slug, Minecraft]
   ])
   const Game = $derived(games.get(params.game))
 </script>
